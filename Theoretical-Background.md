@@ -1,1 +1,1 @@
-TBF
+![Forest-guided clustering approach.](https://github.com/HelmholtzAI-Consultants-Munich/forest_guided_clustering/blob/main/data/fgc_overview.png)
