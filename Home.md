@@ -6,9 +6,6 @@ Explainability methods like variable importance pinpoint the individual contribu
 ![Forest-guided clustering approach.](https://github.com/HelmholtzAI-Consultants-Munich/forest_guided_clustering/blob/main/data/fgc_overview.png)
 
 
-***
-
-
 # About
 
-- Theoretical Background
+- [Theoretical Background](https://github.com/HelmholtzAI-Consultants-Munich/forest_guided_clustering/wiki/Theoretical-Background)
